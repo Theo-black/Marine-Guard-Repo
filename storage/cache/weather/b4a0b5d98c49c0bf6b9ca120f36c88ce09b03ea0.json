@@ -1,0 +1,47 @@
+{
+    "lat": 18.782835,
+    "lng": -78.75714,
+    "timestamp_utc": "2026-03-15T13:05:56+00:00",
+    "cached": false,
+    "data_fresh": true,
+    "source_meta": {
+        "openmeteo_forecast": {
+            "ok": true,
+            "observed_at_utc": "2026-03-15T12:00:00+00:00",
+            "fresh": true
+        },
+        "openmeteo_marine": {
+            "ok": true,
+            "observed_at_utc": "2026-03-15T12:00:00+00:00",
+            "fresh": true
+        },
+        "sunrise_sunset": {
+            "ok": true,
+            "fresh": true
+        }
+    },
+    "wind": {
+        "speed_kts": 14,
+        "dir_deg": 94,
+        "gust_kts": 18.5,
+        "confidence": 0.9
+    },
+    "current": {
+        "speed_kts": 0.78,
+        "dir_deg": 333,
+        "confidence": 0.85
+    },
+    "wave": {
+        "height_m": 1,
+        "period_s": 4.7,
+        "dir_deg": 98,
+        "confidence": 0.82
+    },
+    "visibility_nm": 13.03,
+    "sea_state": 2,
+    "daylight": {
+        "sunrise_utc": "2026-03-15T11:21:50+00:00",
+        "sunset_utc": "2026-03-15T23:25:53+00:00",
+        "is_day": true
+    }
+}

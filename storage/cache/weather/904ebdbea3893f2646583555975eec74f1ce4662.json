@@ -1,0 +1,45 @@
+{
+    "lat": 19.186375065310955,
+    "lng": -79.158591,
+    "timestamp_utc": "2026-03-14T23:51:57+00:00",
+    "sources": {
+        "wind": [
+            "openmeteo",
+            "metno"
+        ],
+        "current": [
+            "openmeteo_marine",
+            "oscar"
+        ],
+        "wave": [
+            "openmeteo_marine"
+        ],
+        "daylight": [
+            "sunrise_sunset"
+        ]
+    },
+    "wind": {
+        "speed_kts": 17,
+        "dir_deg": 88,
+        "gust_kts": 21,
+        "confidence": 0.82
+    },
+    "current": {
+        "speed_kts": 1.45,
+        "dir_deg": 264,
+        "confidence": 0.75
+    },
+    "wave": {
+        "height_m": 1.6,
+        "period_s": 9,
+        "dir_deg": 256,
+        "confidence": 0.8
+    },
+    "visibility_nm": 13,
+    "sea_state": 4,
+    "daylight": {
+        "sunrise_utc": "2026-03-14T11:00:00Z",
+        "sunset_utc": "2026-03-14T23:00:00Z",
+        "is_day": false
+    }
+}
